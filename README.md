@@ -30,4 +30,4 @@ Train machine learning model
 Evaluate model performance
 Visualize results
 
-Feel Free to contact
+Feel Free to contribut
